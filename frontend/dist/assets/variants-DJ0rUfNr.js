@@ -1,0 +1,1 @@
+const a={initial:{opacity:0,y:12},animate:{opacity:1,y:0,transition:{duration:.4,ease:[.16,1,.3,1]}},exit:{opacity:0,y:-10,transition:{duration:.2}}},i={animate:{transition:{staggerChildren:.08,delayChildren:.1}}},t={initial:{opacity:0,y:16},animate:{opacity:1,y:0,transition:{duration:.4,ease:[.16,1,.3,1]}}};export{t as i,a as p,i as s};
