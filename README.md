@@ -69,7 +69,7 @@ Includes 16 collections: `users`, `vendors`, `destinations`, `hotels`, `restaura
 
 ---
 
-## 6. Demo Credentials (Priority 13)
+## 6. Demo Credentials 
 Use the header dropdown switcher, or log in manually with the password **`password123`**:
 
 * **Tourist Account**: `tourist@yatrasetu.gov.in`
